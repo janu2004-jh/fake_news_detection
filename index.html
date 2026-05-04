@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📰 Fake News Detection System</h1>
+    <p class="subtitle">Check if news is real or fake</p>
+
+    <form action="/predict" method="post">
+        <textarea name="news" placeholder="Paste your news article here..." required></textarea>
+
+        <button type="submit">Analyze News</button>
+    </form>
+
+</div>
+
+</body>
+</html>

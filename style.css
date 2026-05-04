@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* Center container */
+.container {
+    width: 50%;
+    margin: 100px auto;
+    padding: 40px;
+    background: #1e293b;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 90%;
+    height: 150px;
+    border-radius: 10px;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2563eb;
+}body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Main layout */
+.main-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: #1e293b;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Result text */
+.result-text {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Progress bar */
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background: #cbd5e1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #4f46e5, #3b82f6);
+}
+
+/* Percentage text */
+.percent-text {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* Feedback */
+.feedback-text {
+    margin-top: 25px;
+    color: #94a3b8;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 15px;
+}
+
+.real-btn {
+    background: #22c55e;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-right: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.fake-btn {
+    background: #ef4444;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Back button */
+.back-btn {
+    margin-top: 20px;
+    background: white;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.progress-bar {
+    width: 80%;   /* temporary fixed */
+}

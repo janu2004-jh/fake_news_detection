@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="main-container">
+
+    <h1 class="title">Fake News Prediction</h1>
+
+    <div class="card">
+
+        <!-- RESULT -->
+        <h2 class="result-text">{{ label }}</h2>
+
+        <!-- PROGRESS BAR -->
+        <div class="progress-container">
+            <div class="progress-bar" id="bar" data-width="{{ percent }}"></div>
+        </div>
+
+        <script>
+            const bar = document.getElementById("bar");
+            const percent = bar.getAttribute("data-width");
+
+            bar.style.width = percent + "%";
+        </script>
+
+        <!-- FEEDBACK -->
+        <p class="feedback-text">
+            Give us some feedback if we predicted it wrong
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="buttons">
+            <button class="real-btn">Real</button>
+            <button class="fake-btn">Fake</button>
+        </div>
+
+        <!-- BACK -->
+        <a href="/">
+            <button class="back-btn">⬅ Back</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
